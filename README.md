@@ -45,5 +45,5 @@ Paste your key into the sidebar. It is not written to any file.
 - Your prompts are sent to third-party model providers. Don't enter private data.
   
 ## Authors
-- Dev-GameLegend
-- majumderswastik2020-dot
+- Dev-GameLegend😊
+- majumderswastik2020-dot😊
