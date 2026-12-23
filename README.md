@@ -43,3 +43,7 @@ Paste your key into the sidebar. It is not written to any file.
 - A 404 is not remembered if the backup also fails.
 - If the final step fails, the long work log is kept in the chat history.
 - Your prompts are sent to third-party model providers. Don't enter private data.
+  
+## Authors
+- Dev-GameLegend
+- majumderswastik2020-dot
