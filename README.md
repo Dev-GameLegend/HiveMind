@@ -15,7 +15,7 @@ Small talk gets a single quick reply. If a model fails, the app tries `openroute
 You need Python 3.9+ and an OpenRouter API key.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/hivemind.git
+git clone https://github.com/Dev-GameLegend/hivemind.git
 cd hivemind
 pip install -r requirements.txt
 streamlit run hivemind.py
