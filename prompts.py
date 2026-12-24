@@ -9,3 +9,8 @@ REVIEW = ("Attack these proposals. List real errors, bugs and gaps, and say whic
           "and why. Do not rewrite everything.")
 FINAL = ("Give the user one final answer to the latest request. Take the strongest parts, fix "
          "the valid review points, and do not mention the agents. Never claim code was tested.")
+QUICK = "Answer the latest request directly, correctly and concisely."
+NOTE = ("From this exchange, write at most 3 short notes worth remembering later: the user's "
+        "preferences, project facts, or solutions that worked. Start each line with '- '. "
+        "Never include passwords, keys or personal contact details. If nothing is worth "
+        "keeping, reply NONE.")

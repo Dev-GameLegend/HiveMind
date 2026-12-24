@@ -36,3 +36,14 @@ def solve(settings, task):
     final = one(settings, finishers, "writing the final answer", prompts.FINAL, work,
                 visible=False)
     return final or f"The final step failed. Here is the work so far:\n\n{work}"
+
+
+def quick(settings, task):
+    """One agent, one answer."""
+    return one(settings, ROUTERS, "answering", prompts.QUICK, task, visible=False)
+
+
+def learn(settings, question, answer):
+    """Ask one agent what is worth remembering (costs one extra request)."""
+    exchange = f"USER:\n{question[:4000]}\n\nANSWER:\n{answer[:4000]}"
+    return one(settings, ROUTERS, "making notes", prompts.NOTE, exchange, visible=False)
