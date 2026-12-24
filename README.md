@@ -34,6 +34,15 @@ Paste your key into the sidebar. It is not written to any file.
 | `team.py` | Running agents and handling failures |
 | `pipeline.py` | Order of the steps |
 
+## Memory and quick mode
+
+- **Quick mode:** one agent answers, using fewer requests.
+- **Saved chats:** stored in `hivemind_data/chats` on your computer.
+- **Learn from chats:** agents save short notes and reuse them. Uses one extra request per message.
+- **Retention:** keep memory for 3, 6, 9 or 12 months, or permanently.
+
+Saved notes and recent messages are sent to the model providers.
+
 ## Limits and known issues
 
 - A general question uses at least 6 requests and a coding one at least 8, so free daily limits run out quickly.
@@ -45,5 +54,6 @@ Paste your key into the sidebar. It is not written to any file.
 - Your prompts are sent to third-party model providers. Don't enter private data.
   
 ## Authors
+
 - Dev-GameLegend😊
 - majumderswastik2020-dot😊
